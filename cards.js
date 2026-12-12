@@ -12,7 +12,7 @@ const BOTH = ["Shravan", "Aathira"];
 window.CARDS = [
   {
     id: "sbi_octane",
-    image: "cards/sbi_octane.webp",
+    image: "sbi_octane.webp",
     name: "BPCL SBI Octane",
     bank: "SBI Card",
     colors: ["#4a1420", "#8c2a3c"],
@@ -32,7 +32,7 @@ window.CARDS = [
   },
   {
     id: "amazon_icici",
-    image: "cards/amazon_icici.webp",
+    image: "amazon_icici.webp",
     name: "Amazon Pay ICICI",
     bank: "ICICI Bank",
     colors: ["#131a22", "#37475a"],
@@ -53,7 +53,7 @@ window.CARDS = [
   },
   {
     id: "hdfc_regalia_gold",
-    image: "cards/hdfc_regalia_gold.webp",
+    image: "hdfc_regalia_gold.webp",
     name: "HDFC Regalia Gold",
     bank: "HDFC Bank",
     colors: ["#5a4a1e", "#b8953f"],
@@ -77,7 +77,7 @@ window.CARDS = [
   },
   {
     id: "hdfc_rupay_upi",
-    image: "cards/hdfc_rupay_upi.webp",
+    image: "hdfc_rupay_upi.webp",
     name: "HDFC UPI RuPay",
     bank: "HDFC Bank",
     colors: ["#003b7a", "#1b6fd1"],
@@ -97,7 +97,7 @@ window.CARDS = [
   },
   {
     id: "hsbc_live_plus",
-    image: "cards/hsbc_live_plus.webp",
+    image: "hsbc_live_plus.webp",
     name: "HSBC Live+",
     bank: "HSBC",
     colors: ["#5c0010", "#db0011"],
@@ -115,7 +115,7 @@ window.CARDS = [
   },
   {
     id: "sbi_cashback",
-    image: "cards/sbi_cashback.webp",
+    image: "sbi_cashback.webp",
     name: "SBI Cashback",
     bank: "SBI Card",
     colors: ["#2a1b5e", "#5b3fc4"],
@@ -136,7 +136,7 @@ window.CARDS = [
   },
   {
     id: "hdfc_millennia",
-    image: "cards/hdfc_millennia.webp",
+    image: "hdfc_millennia.webp",
     name: "HDFC Millennia",
     bank: "HDFC Bank",
     colors: ["#1d2671", "#c33764"],

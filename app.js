@@ -88,7 +88,7 @@
     const el = $("#result");
     if (!state.cat) { el.innerHTML = `<p class="placeholder">Select a spend category above.</p>`; return; }
     const cards = myCards();
-    if (!allCards.length) { el.innerHTML = `<p class="placeholder">No cards set up yet. Add them in data/cards.js.</p>`; return; }
+    if (!allCards.length) { el.innerHTML = `<p class="placeholder">No cards set up yet. Add them in cards.js.</p>`; return; }
     if (!cards.length) { el.innerHTML = `<p class="placeholder">No cards for ${esc(profile)}.</p>`; return; }
 
     const cat = catIndex[state.cat];

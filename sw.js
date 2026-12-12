@@ -1,7 +1,7 @@
 // Offline cache. Bump VERSION whenever you change cards or categories.
-const VERSION = "cp-v8";
+const VERSION = "cp-v9";
 const FILES = ["./", "index.html", "styles.css", "app.js", "engine.js",
-  "data/categories.js", "data/cards.js", "manifest.webmanifest", "icons/icon-180.png", "icons/icon-192.png"];
+  "categories.js", "cards.js", "manifest.webmanifest", "icon-180.png", "icon-192.png"];
 
 self.addEventListener("install", e => e.waitUntil(caches.open(VERSION).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener("activate", e => e.waitUntil(
