@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Card Picker</title>
+  <meta name="claude:search" content="A mobile credit card recommender. Pick a spend category such as fuel, Amazon, Myntra, groceries or utility bills, optionally enter an amount, and see the primary and secondary card that give the best reward. Dark, phone-first layout with category pills and card tiles, like a rewards optimiser.">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0d0f14">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Card Picker">
+  <link rel="apple-touch-icon" href="icons/icon-180.png">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header>
+    <div>
+      <h1>Which card?</h1>
+      <p class="sub">Pick a spend, get the best card.</p>
+    </div>
+  </header>
+
+  <div id="profiles" class="profiles" role="radiogroup" aria-label="Whose cards" hidden></div>
+
+  <div id="sampleBanner" class="banner" hidden>Demo card data — replace <code>data/cards.js</code> with your cards.</div>
+
+  <div class="controls">
+    <input id="search" type="search" placeholder="Search spends (e.g. BPCL, Myntra, rent)" autocomplete="off">
+    <div class="amount">
+      <span>₹</span>
+      <input id="amount" type="number" inputmode="decimal" min="0" placeholder="Amount (optional)">
+    </div>
+  </div>
+
+  <nav id="groups" class="groups" aria-label="Spend groups"></nav>
+  <section id="pills" class="pills" aria-label="Spend categories"></section>
+
+  <section id="result" class="result" aria-live="polite"></section>
+
+  <footer>Estimates based on each card's published terms. Merchant codes decide the final reward.</footer>
+
+  <script src="data/categories.js"></script>
+  <script src="data/cards.js"></script>
+  <script src="engine.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
